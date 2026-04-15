@@ -1,15 +1,15 @@
   
-Manual / Instructions for your projects starts here !
+# Finleaf Isle - Prototype
+
+# Built With
+- MonoGame Framework
+- C#
+- Tiled Map Editor
+
 # Directory Tree
 ```
-2567-2-cs403-final-submission-67-1_26_lpp-r1/  
+FinLeafIsle/  
 ├── README.md  
-├── demo  
-│   └── 67-1_26_lpp-r1_demo.mp4  
-├── final_reports  
-│   ├── 67-1_26_lpp-r1.pdf  
-│   ├── 67-1_26_lpp-r1_abstract_en.txt  
-│   └── 67-1_26_lpp-r1_abstract_th.txt
 ├── FinLeafIsle
 │   ├── .config
 │   │   └── dotnet-tools.json
